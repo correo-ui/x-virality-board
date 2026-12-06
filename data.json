@@ -1,281 +1,67 @@
 {
- "title": "Digest diario — escaneo 24h al 2026-12-05 10:30",
- "date": "2026-12-05",
+ "title": "Digest diario — escaneo 24h al 2026-12-06 10:30",
+ "date": "2026-12-06",
  "timezone": "America/Santiago",
- "updated": "2026-12-05T10:50:00-03:00",
+ "updated": "2026-12-06T10:55:00-03:00",
  "brand_title": "Grok Bot X Virality Score",
  "brand_handle": "@Drrubentorrest",
  "hits": [
   {
-   "name": "midudev",
-   "display_name": "midudev",
-   "handle": "@midudev",
-   "area": "ai",
-   "views": 43201,
-   "likes": 1502,
-   "replies": 58,
-   "reposts": 111,
-   "url": "https://x.com/midudev/status/2128848367761440866",
-   "status_url": "https://x.com/midudev/status/2128848367761440866",
-   "text": "Es verdad que la IA te multiplica. Pero crack, si tu criterio es 0, ya sabes el resultado...",
-   "original_en": "Es verdad que la IA te multiplica. Pero crack, si tu criterio es 0, ya sabes el resultado...",
-   "highlight": true,
-   "created_at": "2026-12-04T13:46:17.000Z",
-   "window": "24h"
-  },
-  {
    "name": "ErickSky",
    "display_name": "ErickSky",
    "handle": "@ErickSky",
    "area": "ai",
-   "views": 29695,
-   "likes": 289,
-   "replies": 17,
-   "reposts": 5,
-   "url": "https://x.com/ErickSky/status/2128953234241061015",
-   "status_url": "https://x.com/ErickSky/status/2128953234241061015",
-   "text": "No veo ni a un solo Dev buildeando soluciones para ellas...\n\nOdian el dinero. https://t.co/kr2ekELllh",
-   "original_en": "No veo ni a un solo Dev buildeando soluciones para ellas...\n\nOdian el dinero. https://t.co/kr2ekELllh",
+   "views": 307749,
+   "likes": 5850,
+   "replies": 42,
+   "reposts": 112,
+   "url": "https://x.com/ErickSky/status/2129428332953411739",
+   "status_url": "https://x.com/ErickSky/status/2129428332953411739",
+   "text": "Reconozco una edición hecha con Claude cuando la veo. https://t.co/waXuDkVyfG",
+   "original_en": "Reconozco una edición hecha con Claude cuando la veo. https://t.co/waXuDkVyfG",
    "highlight": true,
-   "created_at": "2026-12-04T20:42:59.000Z",
+   "created_at": "2026-12-06T04:10:52.000Z",
    "window": "24h"
   },
   {
-   "name": "freddier",
-   "display_name": "freddier",
-   "handle": "@freddier",
+   "name": "endocrinorosero",
+   "display_name": "endocrinorosero",
+   "handle": "@endocrinorosero",
+   "area": "health",
+   "views": 109439,
+   "likes": 346,
+   "replies": 28,
+   "reposts": 21,
+   "url": "https://x.com/endocrinorosero/status/2129351070971277487",
+   "status_url": "https://x.com/endocrinorosero/status/2129351070971277487",
+   "text": "Con los tratamientos de GLP-1/GIP, conocidos como inyecciones para adelgazar, los resultados son increíbles\nSe pierde peso como nunca antes, los niveles de azúcar bajan de forma asombrosa\nTodo el mundo está muy contento. Los pacientes, los médicos, las farmacéuticas.\n\nSolo debo",
+   "original_en": "Con los tratamientos de GLP-1/GIP, conocidos como inyecciones para adelgazar, los resultados son increíbles\nSe pierde peso como nunca antes, los niveles de azúcar bajan de forma asombrosa\nTodo el mundo está muy contento. Los pacientes, los médicos, las farmacéuticas.\n\nSolo debo",
+   "highlight": true,
+   "created_at": "2026-12-05T23:03:51.000Z",
+   "window": "24h",
+   "draft_en": "[R1 · respuesta] Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, una retinopatía diabética que ya existía puede empeorar de forma transitoria.\n\nEn el ensayo de 2 años que recoge la ficha de Ozempic (diabetes tipo 2, alto riesgo cardiovascular), las complicaciones de retinopatía fueron 8,2% con el fármaco vs. 5,2% con placebo en quienes ya tenían retinopatía, y 0,7% vs. 0,4% en quienes no la tenían.\n\nSi tienes diabetes y vas a usar uno de estos medicamentos, dile a tu médico si tienes retinopatía y controla tu fondo de ojo. Si notas cambios en tu visión durante el tratamiento, avísale.\n\nFuente: Ficha FDA de Ozempic (DailyMed, sección 5.3) y ficha FDA de Mounjaro (DailyMed, actualizada nov-2026, sección 5.7)",
+   "draft_keywords": [
+    "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria"
+   ],
+   "why_hit": "Objetivo de respuesta R1 (GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria). Base verificada: Ozempic 5.3: «In a 2-year trial involving patients with type 2 diabetes and high cardiovascular risk, more events of diabetic retinopathy complications occurred in patients treated with OZEMPIC (3.0%) compared to placebo (1.8%). The absolute risk increase for diabetic retinopathy complications was larger among patients with a history of diabetic retinopathy at baseline (OZEMPIC 8.2%, placebo 5.2%) than among patients without a known history of diabetic retinopathy (OZEMPIC 0.7%, placebo 0.4%). Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy»; «Patients with a history of diabetic retinopathy should be monitored for progression of diabetic retinopathy». Guía del paciente: «tell your healthcare provider if you… have a history of diabetic retinopathy»; «Tell your healthcare provider if you have changes in vision during treatment». Mounjaro 5.7: «Temporary worsening of diabetic retinopathy has been reported with rapid improvement in glucose control».",
+   "hook": "Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, u",
+   "top10_rank": 1
+  },
+  {
+   "name": "ConnorTalksAI",
+   "display_name": "ConnorTalksAI",
+   "handle": "@ConnorTalksAI",
    "area": "ai",
-   "views": 18963,
-   "likes": 372,
-   "replies": 24,
-   "reposts": 36,
-   "url": "https://x.com/freddier/status/2128939403443896715",
-   "status_url": "https://x.com/freddier/status/2128939403443896715",
-   "text": "\"Se contradicen cuando dicen que AI daña el cerebro, pero que hay que usar AI en todo\". No, no es una contradicción. \n\nLa confusión nace de creer que el mundo es simple y se puede explicar en una frase. En la realidad:\n * Escribir texto con AI pudre tu mente, porque escribir es",
-   "original_en": "\"Se contradicen cuando dicen que AI daña el cerebro, pero que hay que usar AI en todo\". No, no es una contradicción. \n\nLa confusión nace de creer que el mundo es simple y se puede explicar en una frase. En la realidad:\n * Escribir texto con AI pudre tu mente, porque escribir es",
-   "highlight": true,
-   "created_at": "2026-12-04T19:48:02.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "biobio",
-   "display_name": "biobio",
-   "handle": "@biobio",
-   "area": "health",
-   "views": 18201,
-   "likes": 61,
-   "replies": 14,
-   "reposts": 16,
-   "url": "https://x.com/biobio/status/2128856389460357491",
-   "status_url": "https://x.com/biobio/status/2128856389460357491",
-   "text": "\"Muchos empleos desaparecerán\": Bill Gates propone 7 pasos urgentes para combatir el impacto de la IA\nhttps://t.co/l8fx97Ajrh",
-   "original_en": "\"Muchos empleos desaparecerán\": Bill Gates propone 7 pasos urgentes para combatir el impacto de la IA\nhttps://t.co/l8fx97Ajrh",
-   "highlight": true,
-   "created_at": "2026-12-04T14:18:10.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "ThiagoMonechesi",
-   "display_name": "ThiagoMonechesi",
-   "handle": "@ThiagoMonechesi",
-   "area": "health",
-   "views": 10219,
-   "likes": 157,
-   "replies": 9,
-   "reposts": 1,
-   "url": "https://x.com/ThiagoMonechesi/status/2129014749450866864",
-   "status_url": "https://x.com/ThiagoMonechesi/status/2129014749450866864",
-   "text": "Mi planta ahora tiene su propio agente de IA \n\nLe di a Grok Bot el cuidado de mi planta. Un ESP32 mide la humedad, el agente analiza los datos y la especie, y cuando hace falta la riega con una bomba peristáltica conectada a un relé\n\nSé que podría regarla solo en base a la https://t.co/Uj9xpzTQGq https://t.co/EATSRLx6Eb",
-   "original_en": "Mi planta ahora tiene su propio agente de IA \n\nLe di a Grok Bot el cuidado de mi planta. Un ESP32 mide la humedad, el agente analiza los datos y la especie, y cuando hace falta la riega con una bomba peristáltica conectada a un relé\n\nSé que podría regarla solo en base a la https://t.co/Uj9xpzTQGq https://t.co/EATSRLx6Eb",
-   "highlight": true,
-   "created_at": "2026-12-05T00:47:26.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "biobio",
-   "display_name": "biobio",
-   "handle": "@biobio",
-   "area": "health",
-   "views": 6931,
-   "likes": 24,
-   "replies": 3,
-   "reposts": 7,
-   "url": "https://x.com/biobio/status/2128899916785205520",
-   "status_url": "https://x.com/biobio/status/2128899916785205520",
-   "text": "OpenAI enfrenta primera denuncia por el impacto de su IA en el medio ambiente\nhttps://t.co/E6vgUJGlAV",
-   "original_en": "OpenAI enfrenta primera denuncia por el impacto de su IA en el medio ambiente\nhttps://t.co/E6vgUJGlAV",
-   "highlight": true,
-   "created_at": "2026-12-04T17:11:07.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "nmasunivision",
-   "display_name": "nmasunivision",
-   "handle": "@nmasunivision",
-   "area": "health",
-   "views": 6194,
-   "likes": 13,
-   "replies": 2,
-   "reposts": 2,
-   "url": "https://x.com/nmasunivision/status/2128932803886633142",
-   "status_url": "https://x.com/nmasunivision/status/2128932803886633142",
-   "text": "Estudios recientes señalan que los medicamentos GLP-1, como Ozempic, generan tres efectos relevantes en la salud sexual masculina. En hombres con obesidad o diabetes tipo 2, estos fármacos elevaron en promedio un 31% la testosterona total tras un año de uso.",
-   "original_en": "Estudios recientes señalan que los medicamentos GLP-1, como Ozempic, generan tres efectos relevantes en la salud sexual masculina. En hombres con obesidad o diabetes tipo 2, estos fármacos elevaron en promedio un 31% la testosterona total tras un año de uso.",
-   "highlight": true,
-   "created_at": "2026-12-04T19:21:48.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "biobio",
-   "display_name": "biobio",
-   "handle": "@biobio",
-   "area": "health",
-   "views": 5528,
-   "likes": 21,
-   "replies": 1,
-   "reposts": 10,
-   "url": "https://x.com/biobio/status/2128911698601836794",
-   "status_url": "https://x.com/biobio/status/2128911698601836794",
-   "text": "De una sábana inteligente a rehabilitación virtual: proyectos tecnológicos buscan transformar la salud\nhttps://t.co/qoVejp7TvN",
-   "original_en": "De una sábana inteligente a rehabilitación virtual: proyectos tecnológicos buscan transformar la salud\nhttps://t.co/qoVejp7TvN",
-   "highlight": true,
-   "created_at": "2026-12-04T17:57:56.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "0xMorlex",
-   "display_name": "0xMorlex",
-   "handle": "@0xMorlex",
-   "area": "health",
-   "views": 4916,
-   "likes": 65,
-   "replies": 7,
-   "reposts": 4,
-   "url": "https://x.com/0xMorlex/status/2128967116774580572",
-   "status_url": "https://x.com/0xMorlex/status/2128967116774580572",
-   "text": "SpaceXAI engineer Lauren Tan runs 20+ Grok Bots, and i just plugged her chief of staff into Hermes Agent on my PC\n\nthis setup + 10 repos below will turn your Grok Bot into a cloud boss with a local worker that uses your files, GPU and model\n\njust send this post to your Grok Bot + https://t.co/z87A22vogG https://t.co/M0FE6eAJcu",
-   "original_en": "SpaceXAI engineer Lauren Tan runs 20+ Grok Bots, and i just plugged her chief of staff into Hermes Agent on my PC\n\nthis setup + 10 repos below will turn your Grok Bot into a cloud boss with a local worker that uses your files, GPU and model\n\njust send this post to your Grok Bot + https://t.co/z87A22vogG https://t.co/M0FE6eAJcu",
-   "highlight": false,
-   "created_at": "2026-12-04T21:38:09.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "Cooperativa",
-   "display_name": "Cooperativa",
-   "handle": "@Cooperativa",
-   "area": "health",
-   "views": 3817,
-   "likes": 7,
-   "replies": 0,
-   "reposts": 1,
-   "url": "https://x.com/Cooperativa/status/2128976713103093849",
-   "status_url": "https://x.com/Cooperativa/status/2128976713103093849",
-   "text": "Google lanza plataforma experimental gratuita impulsada por IA para el aprendizaje personalizado de idiomas. [Vía @supergeekcl]\n\nLee la nota completa aquí: https://t.co/zHhvv6Bty7",
-   "original_en": "Google lanza plataforma experimental gratuita impulsada por IA para el aprendizaje personalizado de idiomas. [Vía @supergeekcl]\n\nLee la nota completa aquí: https://t.co/zHhvv6Bty7",
-   "highlight": false,
-   "created_at": "2026-12-04T22:16:17.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "LondonoMd",
-   "display_name": "LondonoMd",
-   "handle": "@LondonoMd",
-   "area": "health",
-   "views": 3456,
-   "likes": 17,
-   "replies": 0,
-   "reposts": 0,
-   "url": "https://x.com/LondonoMd/status/2129017223775916520",
-   "status_url": "https://x.com/LondonoMd/status/2129017223775916520",
-   "text": "La ligereza para escribir en redes es increíble.\nLa falsa dicotomía entre medicamentos y ejercicio es muestra de Ignorancia.\nTodo paciente que entra en programas para bajar de peso que incluyen medicamentos como Mounjaro u Ozempic tienen y repito TIENEN como recomendación la https://t.co/8XpEEd3eE4",
-   "original_en": "La ligereza para escribir en redes es increíble.\nLa falsa dicotomía entre medicamentos y ejercicio es muestra de Ignorancia.\nTodo paciente que entra en programas para bajar de peso que incluyen medicamentos como Mounjaro u Ozempic tienen y repito TIENEN como recomendación la https://t.co/8XpEEd3eE4",
-   "highlight": false,
-   "created_at": "2026-12-05T00:57:16.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "Profeco",
-   "display_name": "Profeco",
-   "handle": "@Profeco",
-   "area": "health",
-   "views": 3438,
-   "likes": 13,
-   "replies": 1,
+   "views": 30151,
+   "likes": 159,
+   "replies": 124,
    "reposts": 6,
-   "url": "https://x.com/Profeco/status/2128958442551271718",
-   "status_url": "https://x.com/Profeco/status/2128958442551271718",
-   "text": "🚨 ¡Cuidado con los productos que se ofrecen como Tirzepatida en internet! La Profeco difunde el aviso de riesgo de Cofepris por la comercialización de productos presuntamente falsificados y sin autorización sanitaria en plataformas digitales, redes sociales y aplicaciones https://t.co/gwZ675xsI7",
-   "original_en": "🚨 ¡Cuidado con los productos que se ofrecen como Tirzepatida en internet! La Profeco difunde el aviso de riesgo de Cofepris por la comercialización de productos presuntamente falsificados y sin autorización sanitaria en plataformas digitales, redes sociales y aplicaciones https://t.co/gwZ675xsI7",
-   "highlight": false,
-   "created_at": "2026-12-04T21:03:41.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "adnradiochile",
-   "display_name": "adnradiochile",
-   "handle": "@adnradiochile",
-   "area": "health",
-   "views": 2876,
-   "likes": 2,
-   "replies": 0,
-   "reposts": 0,
-   "url": "https://x.com/adnradiochile/status/2129039303581856237",
-   "status_url": "https://x.com/adnradiochile/status/2129039303581856237",
-   "text": "Inteligencia Artificial para pymes: por qué el autoconocimiento humano será más determinante que la tecnología\n\nhttps://t.co/qctT66dBju",
-   "original_en": "Inteligencia Artificial para pymes: por qué el autoconocimiento humano será más determinante que la tecnología\n\nhttps://t.co/qctT66dBju",
-   "highlight": false,
-   "created_at": "2026-12-05T02:25:00.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "ErickSky",
-   "display_name": "ErickSky",
-   "handle": "@ErickSky",
-   "area": "ai",
-   "views": 2855,
-   "likes": 40,
-   "replies": 5,
-   "reposts": 0,
-   "url": "https://x.com/ErickSky/status/2128907659537486045",
-   "status_url": "https://x.com/ErickSky/status/2128907659537486045",
-   "text": "Recuerdan el post de ayer de la red social de agentes que negocian entre ellos y todo eso??\n\nPubliqué y el chad se puso a hablarle a otros agentes buscandome chamba... 5 minutos después miren lo que sucedió👇 https://t.co/3yZkMZ3zXO",
-   "original_en": "Recuerdan el post de ayer de la red social de agentes que negocian entre ellos y todo eso??\n\nPubliqué y el chad se puso a hablarle a otros agentes buscandome chamba... 5 minutos después miren lo que sucedió👇 https://t.co/3yZkMZ3zXO",
-   "highlight": false,
-   "created_at": "2026-12-04T17:41:53.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "freddier",
-   "display_name": "freddier",
-   "handle": "@freddier",
-   "area": "ai",
-   "views": 2831,
-   "likes": 23,
-   "replies": 2,
-   "reposts": 3,
-   "url": "https://x.com/freddier/status/2128936973373210775",
-   "status_url": "https://x.com/freddier/status/2128936973373210775",
-   "text": "\"Se contradicen cuando dicen que AI daña el cerebro, pero que hay que usar AI en todo\". No, no es una contradicción. \n\nLa confusión nace de creer que el mundo es simple y se puede explicar en una frase. En la realidad:\n * Escribir texto con AI pudre tu mente, porque escribir es",
-   "original_en": "\"Se contradicen cuando dicen que AI daña el cerebro, pero que hay que usar AI en todo\". No, no es una contradicción. \n\nLa confusión nace de creer que el mundo es simple y se puede explicar en una frase. En la realidad:\n * Escribir texto con AI pudre tu mente, porque escribir es",
-   "highlight": false,
-   "created_at": "2026-12-04T19:38:22.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "Cooperativa",
-   "display_name": "Cooperativa",
-   "handle": "@Cooperativa",
-   "area": "health",
-   "views": 2817,
-   "likes": 15,
-   "replies": 1,
-   "reposts": 6,
-   "url": "https://x.com/Cooperativa/status/2128977650920350187",
-   "status_url": "https://x.com/Cooperativa/status/2128977650920350187",
-   "text": "[Audio] Finlandia: Chile es importante para la IA no solo por sus minerales, sino también por su capital humano https://t.co/V5nIziyGfT https://t.co/j1zr9Ae6a4",
-   "original_en": "[Audio] Finlandia: Chile es importante para la IA no solo por sus minerales, sino también por su capital humano https://t.co/V5nIziyGfT https://t.co/j1zr9Ae6a4",
-   "highlight": false,
-   "created_at": "2026-12-04T22:20:01.000Z",
+   "url": "https://x.com/ConnorTalksAI/status/2129241124288057851",
+   "status_url": "https://x.com/ConnorTalksAI/status/2129241124288057851",
+   "text": "What is the best 24/7 AI Agent?\n\nMeta Muse\nGrok Bot\nClaude Duet\nChatGPT Dots\n\nBe honest… https://t.co/d6Oj6kLVA9",
+   "original_en": "What is the best 24/7 AI Agent?\n\nMeta Muse\nGrok Bot\nClaude Duet\nChatGPT Dots\n\nBe honest… https://t.co/d6Oj6kLVA9",
+   "highlight": true,
+   "created_at": "2026-12-05T15:46:58.000Z",
    "window": "24h"
   },
   {
@@ -283,124 +69,115 @@
    "display_name": "CNNChile",
    "handle": "@CNNChile",
    "area": "health",
-   "views": 2745,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 1,
-   "url": "https://x.com/CNNChile/status/2128985613160665438",
-   "status_url": "https://x.com/CNNChile/status/2128985613160665438",
-   "text": "#AgendaEconómicaPM  | AWS: Avances de la IA agéntica en producción\n\nTema que conversamos con Matt Garman, CEO de Amazon Web Services\n\n💻https://t.co/YGweKA2GSw https://t.co/uTVJwyb1E4",
-   "original_en": "#AgendaEconómicaPM  | AWS: Avances de la IA agéntica en producción\n\nTema que conversamos con Matt Garman, CEO de Amazon Web Services\n\n💻https://t.co/YGweKA2GSw https://t.co/uTVJwyb1E4",
-   "highlight": false,
-   "created_at": "2026-12-04T22:51:39.000Z",
+   "views": 9890,
+   "likes": 14,
+   "replies": 6,
+   "reposts": 16,
+   "url": "https://x.com/CNNChile/status/2129219603452891291",
+   "status_url": "https://x.com/CNNChile/status/2129219603452891291",
+   "text": "ISP detecta preservativos preservativos de origen asiático sin autorización sanitaria y advierte que podrían venderse en todo Chile\nhttps://t.co/G4LX0OWUDF",
+   "original_en": "ISP detecta preservativos preservativos de origen asiático sin autorización sanitaria y advierte que podrían venderse en todo Chile\nhttps://t.co/G4LX0OWUDF",
+   "highlight": true,
+   "created_at": "2026-12-05T14:21:27.000Z",
    "window": "24h"
   },
   {
-   "name": "24HorasTVN",
-   "display_name": "24HorasTVN",
-   "handle": "@24HorasTVN",
-   "area": "health",
-   "views": 2576,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 1,
-   "url": "https://x.com/24HorasTVN/status/2128912220218339505",
-   "status_url": "https://x.com/24HorasTVN/status/2128912220218339505",
-   "text": "❗ #TeSirve \n\nMás de 3 mil becas en tecnología: revisa los cursos de IA, programación y cómo postular \n\nMás detalles ⬇\nhttps://t.co/XTOpOBiMEO",
-   "original_en": "❗ #TeSirve \n\nMás de 3 mil becas en tecnología: revisa los cursos de IA, programación y cómo postular \n\nMás detalles ⬇\nhttps://t.co/XTOpOBiMEO",
-   "highlight": false,
-   "created_at": "2026-12-04T18:00:01.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "kewangx",
-   "display_name": "kewangx",
-   "handle": "@kewangx",
-   "area": "health",
-   "views": 2402,
-   "likes": 12,
-   "replies": 2,
-   "reposts": 2,
-   "url": "https://x.com/kewangx/status/2129020759377080736",
-   "status_url": "https://x.com/kewangx/status/2129020759377080736",
-   "text": "卧槽，这篇 Personal Agent 生态全景笔记写得太扎实、太像一份顶级行研报告了！\n\n现在个人智能体新品几乎天天刷屏，但像作者这样把 Muse、Grok Bot、dots、Claude Duet、Gemini 到小豆、千问 Go! https://t.co/8XiumacjbT",
-   "original_en": "卧槽，这篇 Personal Agent 生态全景笔记写得太扎实、太像一份顶级行研报告了！\n\n现在个人智能体新品几乎天天刷屏，但像作者这样把 Muse、Grok Bot、dots、Claude Duet、Gemini 到小豆、千问 Go! https://t.co/8XiumacjbT",
-   "highlight": false,
-   "created_at": "2026-12-05T01:11:18.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "24HorasTVN",
-   "display_name": "24HorasTVN",
-   "handle": "@24HorasTVN",
-   "area": "health",
-   "views": 2365,
-   "likes": 2,
-   "replies": 1,
+   "name": "nvandewetering",
+   "display_name": "nvandewetering",
+   "handle": "@nvandewetering",
+   "area": "ai",
+   "views": 9003,
+   "likes": 29,
+   "replies": 28,
    "reposts": 0,
-   "url": "https://x.com/24HorasTVN/status/2129172863831654540",
-   "status_url": "https://x.com/24HorasTVN/status/2129172863831654540",
-   "text": "💻 #TecnologíayCiencias\n\nLos trabajos que desaparecerán y los que crecerán con la IA\n\nMás detalles ⬇\nhttps://t.co/Rcy5A7Cpy0",
-   "original_en": "💻 #TecnologíayCiencias\n\nLos trabajos que desaparecerán y los que crecerán con la IA\n\nMás detalles ⬇\nhttps://t.co/Rcy5A7Cpy0",
-   "highlight": false,
-   "created_at": "2026-12-05T11:15:43.000Z",
+   "url": "https://x.com/nvandewetering/status/2129242922373534129",
+   "status_url": "https://x.com/nvandewetering/status/2129242922373534129",
+   "text": "Grok Bot is the best Personal Agent experience if you’re willing to pay the money…\n\nBut in 2027, Claude Duet will mog it. \n\nOne of the big selling features of Grok Bot was the fact that it could (maybe) route to Opus 5.5. \n\nImagine Duet doing that for you… all the time.",
+   "original_en": "Grok Bot is the best Personal Agent experience if you’re willing to pay the money…\n\nBut in 2027, Claude Duet will mog it. \n\nOne of the big selling features of Grok Bot was the fact that it could (maybe) route to Opus 5.5. \n\nImagine Duet doing that for you… all the time.",
+   "highlight": true,
+   "created_at": "2026-12-05T15:54:06.000Z",
    "window": "24h"
   },
   {
-   "name": "T13",
-   "display_name": "T13",
-   "handle": "@T13",
-   "area": "health",
-   "views": 2315,
-   "likes": 3,
+   "name": "ErickSky",
+   "display_name": "ErickSky",
+   "handle": "@ErickSky",
+   "area": "ai",
+   "views": 3207,
+   "likes": 39,
    "replies": 0,
-   "reposts": 2,
-   "url": "https://x.com/T13/status/2128864400983429223",
-   "status_url": "https://x.com/T13/status/2128864400983429223",
-   "text": "Minsal advierte sobre \"mayor circulación de virus respiratorios\" a días del verano: Cuáles son y a quiénes están afectando\nhttps://t.co/rs7pXDgRFK",
-   "original_en": "Minsal advierte sobre \"mayor circulación de virus respiratorios\" a días del verano: Cuáles son y a quiénes están afectando\nhttps://t.co/rs7pXDgRFK",
+   "reposts": 3,
+   "url": "https://x.com/ErickSky/status/2129324409395482932",
+   "status_url": "https://x.com/ErickSky/status/2129324409395482932",
+   "text": "Mientras los demás agentes están generando features, este @bot se queda vigilando el repositorio: revisa PRs o el código que le indiques, detecta los problemas que se van acumulando (patrones inconsistentes, falta de determinismo, código que infla tokens o que no se puede https://t.co/wPM4nOvznY",
+   "original_en": "Mientras los demás agentes están generando features, este @bot se queda vigilando el repositorio: revisa PRs o el código que le indiques, detecta los problemas que se van acumulando (patrones inconsistentes, falta de determinismo, código que infla tokens o que no se puede https://t.co/wPM4nOvznY",
    "highlight": false,
-   "created_at": "2026-12-04T14:50:00.000Z",
+   "created_at": "2026-12-05T21:17:54.000Z",
    "window": "24h"
   },
   {
-   "name": "improvingnox",
-   "display_name": "improvingnox",
-   "handle": "@improvingnox",
-   "area": "health",
-   "views": 1128,
-   "likes": 5,
-   "replies": 2,
+   "name": "ErickSky",
+   "display_name": "ErickSky",
+   "handle": "@ErickSky",
+   "area": "ai",
+   "views": 2422,
+   "likes": 69,
+   "replies": 4,
    "reposts": 0,
-   "url": "https://x.com/improvingnox/status/2129012294172459209",
-   "status_url": "https://x.com/improvingnox/status/2129012294172459209",
-   "text": "La diferencia entre una persona con CATARATAS y otra con GLAUCOMA:\n\n🔴 CUANDO TIENE CATARATAS\n- Su visión se vuelve progresivamente borrosa.\n- Puede sentir que mira a través de un vidrio empañado.\n- Tiene dificultades para ver de noche.\n- Puede notar mayor sensibilidad a la luz.",
-   "original_en": "La diferencia entre una persona con CATARATAS y otra con GLAUCOMA:\n\n🔴 CUANDO TIENE CATARATAS\n- Su visión se vuelve progresivamente borrosa.\n- Puede sentir que mira a través de un vidrio empañado.\n- Tiene dificultades para ver de noche.\n- Puede notar mayor sensibilidad a la luz.",
+   "url": "https://x.com/ErickSky/status/2129365520583414168",
+   "status_url": "https://x.com/ErickSky/status/2129365520583414168",
+   "text": "Las automatizaciones de OC son muy útiles!\n\nPoder chequear cosas con código (sin llamar al LLM cada vez) y solo despertarlo cuando hay algo real que hacer cambia bastante el costo de tener agentes corriendo en background.\n\nSi yo tuviera un empleo usaría esto para no trabajar. https://t.co/0r5zyUpHSd",
+   "original_en": "Las automatizaciones de OC son muy útiles!\n\nPoder chequear cosas con código (sin llamar al LLM cada vez) y solo despertarlo cuando hay algo real que hacer cambia bastante el costo de tener agentes corriendo en background.\n\nSi yo tuviera un empleo usaría esto para no trabajar. https://t.co/0r5zyUpHSd",
    "highlight": false,
-   "created_at": "2026-12-05T00:37:40.000Z",
-   "window": "24h",
-   "draft_en": "[R1 · respuesta] Falta la diferencia más importante: la visión que quita la catarata se recupera con cirugía (9 de cada 10 operados ven mejor después). La que quita el glaucoma, no.\n\nY el glaucoma casi no avisa. Al principio no suele dar síntomas; por eso la mitad de quienes lo tienen no lo sabe. Cuando alguien ya choca con cosas a los costados, el daño está hecho: el tratamiento lo frena, pero no lo revierte.\n\nNo esperes los síntomas. Si tienes más de 60 años o un familiar con glaucoma, pide un examen con dilatación de pupila y campo visual cada 1 a 2 años.\n\nFuente: NEI (nei.nih.gov) páginas «Glaucoma» y «Cataracts», actualizadas 19-ago-2026",
-   "draft_keywords": [
-    "Cataratas vs. glaucoma: la catarata se opera y la visión vuelve; el glaucoma no avisa y su daño no se revierte"
-   ],
-   "why_hit": "Objetivo de respuesta R1 (Cataratas vs. glaucoma: la catarata se opera y la visión vuelve; el glaucoma no avisa y su daño no se revierte). Base verificada: NEI Glaucoma: «At first, glaucoma doesn’t usually have any symptoms. That’s why half of people with glaucoma don’t even know they have it»; «Treatment won’t undo any damage to your vision, but it can stop it from getting worse»; riesgo mayor si «over age 60, especially if you’re Hispanic/Latino» o «family history of glaucoma»; «If you’re at higher risk, you need to get a comprehensive dilated eye exam every 1 to 2 years»; el examen «includes a visual field test». NEI Cataracts: «Cataract surgery is safe and corrects vision problems caused by cataracts»; «9 out of 10 people who get it can see better afterwards».",
-   "hook": "Falta la diferencia más importante: la visión que quita la catarata se recupera con cirugía (9 de cada 10 operados ven m",
-   "top10_rank": 1
+   "created_at": "2026-12-06T00:01:16.000Z",
+   "window": "24h"
+  },
+  {
+   "name": "ErickSky",
+   "display_name": "ErickSky",
+   "handle": "@ErickSky",
+   "area": "ai",
+   "views": 2095,
+   "likes": 53,
+   "replies": 2,
+   "reposts": 1,
+   "url": "https://x.com/ErickSky/status/2129448817619616076",
+   "status_url": "https://x.com/ErickSky/status/2129448817619616076",
+   "text": "Qué locura lo que se puede hacer ahora mismo con IA + ThreeJS\n\nEstamos a nada de un boom de grandes historias contadas de forma preciosa en los videojuegos! https://t.co/xZ0Aa8Exbg",
+   "original_en": "Qué locura lo que se puede hacer ahora mismo con IA + ThreeJS\n\nEstamos a nada de un boom de grandes historias contadas de forma preciosa en los videojuegos! https://t.co/xZ0Aa8Exbg",
+   "highlight": false,
+   "created_at": "2026-12-06T05:32:16.000Z",
+   "window": "24h"
   }
  ],
  "virals": [],
  "outsiders": [],
  "patterns": [
-  "Hilos de bienestar sobre enfermedades oculares: espacio para corregir con datos",
-  "Agentes personales: proyectos maker y setups con mucha tracción, sin postura de RT",
-  "Medios chilenos: política, espectáculos y crimen dominan; salud sin tracción",
-  "GLP-1 en español: hormonas, peso y falsificaciones, no ojos"
+  "GLP-1 en español: entusiasmo por el peso y la glucosa; el ojo aparece solo como miedo («te quedas sin visión»)",
+  "Agentes personales: encuestas de «¿cuál es el mejor?» con muchas respuestas, sin dato nuevo",
+  "Medios chilenos en domingo: política, deporte y crimen; salud solo alertas del ISP",
+  "Calor y UV: avisos de baja tracción; tema ya publicado por RT"
  ],
  "no_hits": [
   {
+   "handle": "@DotCSV",
+   "max_views": 0,
+   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
+  },
+  {
+   "handle": "@freddier",
+   "max_views": 0,
+   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
+  },
+  {
+   "handle": "@midudev",
+   "max_views": 0,
+   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
+  },
+  {
    "handle": "@sergiorocaa",
-   "max_views": 620,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 620."
+   "max_views": 182,
+   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 182."
   },
   {
    "handle": "@bilinkis",
@@ -408,9 +185,19 @@
    "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   },
   {
+   "handle": "@ministeriosalud",
+   "max_views": 969,
+   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 969."
+  },
+  {
+   "handle": "@adnradiochile",
+   "max_views": 1858,
+   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 1.858."
+  },
+  {
    "handle": "@Pajarobere",
-   "max_views": 1812,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 1.812."
+   "max_views": 0,
+   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   },
   {
    "handle": "@juancarlossaid",
@@ -424,18 +211,18 @@
   },
   {
    "handle": "@HeliaMolina_M",
-   "max_views": 962,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 962."
+   "max_views": 0,
+   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   }
  ],
  "virals_window": "last ~48h",
  "virals_target": 20,
- "hits_count": 22,
+ "hits_count": 8,
  "outsiders_count": 0,
  "previous_day": {
-  "date": "2026-12-04",
-  "hits_count": 30,
-  "total_views": 563673
+  "date": "2026-12-05",
+  "hits_count": 22,
+  "total_views": 179469
  },
  "leaderboards": {
   "as_of": "2026-09-15",
@@ -503,65 +290,11 @@
  },
  "day_roster": [
   {
-   "handle": "@midudev",
-   "name": "midudev",
-   "area": "ai",
-   "views": 52278,
-   "total_views": 126015,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@adnradiochile",
-   "name": "adnradiochile",
-   "area": "health",
-   "views": 48099,
-   "total_views": 83623,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@DotCSV",
-   "name": "DotCSV",
-   "area": "ai",
-   "views": 43273,
-   "total_views": 43273,
-   "hit": true,
-   "window": "24h"
-  },
-  {
    "handle": "@ErickSky",
    "name": "ErickSky",
    "area": "ai",
-   "views": 29695,
-   "total_views": 132230,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@freddier",
-   "name": "freddier",
-   "area": "ai",
-   "views": 29303,
-   "total_views": 80458,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@Cooperativa",
-   "name": "Cooperativa",
-   "area": "health",
-   "views": 25024,
-   "total_views": 64249,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@ministeriosalud",
-   "name": "ministeriosalud",
-   "area": "health",
-   "views": 16132,
-   "total_views": 25016,
+   "views": 307749,
+   "total_views": 364118,
    "hit": true,
    "window": "24h"
   },
@@ -569,8 +302,8 @@
    "handle": "@CNNChile",
    "name": "CNNChile",
    "area": "health",
-   "views": 2745,
-   "total_views": 6472,
+   "views": 9890,
+   "total_views": 11273,
    "hit": true,
    "window": "24h"
   },
@@ -578,26 +311,35 @@
    "handle": "@jmanalich",
    "name": "jmanalich",
    "area": "health",
-   "views": 2287,
-   "total_views": 2287,
+   "views": 2717,
+   "total_views": 2717,
    "hit": true,
    "window": "24h"
   },
   {
-   "handle": "@Pajarobere",
-   "name": "Pajarobere",
+   "handle": "@Cooperativa",
+   "name": "Cooperativa",
    "area": "health",
-   "views": 1812,
-   "total_views": 1812,
+   "views": 2568,
+   "total_views": 28972,
+   "hit": true,
+   "window": "24h"
+  },
+  {
+   "handle": "@adnradiochile",
+   "name": "adnradiochile",
+   "area": "health",
+   "views": 1858,
+   "total_views": 9867,
    "hit": false,
    "window": "24h"
   },
   {
-   "handle": "@HeliaMolina_M",
-   "name": "HeliaMolina_M",
+   "handle": "@ministeriosalud",
+   "name": "ministeriosalud",
    "area": "health",
-   "views": 962,
-   "total_views": 962,
+   "views": 969,
+   "total_views": 969,
    "hit": false,
    "window": "24h"
   },
@@ -605,8 +347,35 @@
    "handle": "@sergiorocaa",
    "name": "sergiorocaa",
    "area": "ai",
-   "views": 620,
-   "total_views": 620,
+   "views": 182,
+   "total_views": 182,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@DotCSV",
+   "name": "DotCSV",
+   "area": "ai",
+   "views": 0,
+   "total_views": 0,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@freddier",
+   "name": "freddier",
+   "area": "ai",
+   "views": 0,
+   "total_views": 0,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@midudev",
+   "name": "midudev",
+   "area": "ai",
+   "views": 0,
+   "total_views": 0,
    "hit": false,
    "window": "24h"
   },
@@ -614,6 +383,15 @@
    "handle": "@bilinkis",
    "name": "bilinkis",
    "area": "ai",
+   "views": 0,
+   "total_views": 0,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@Pajarobere",
+   "name": "Pajarobere",
+   "area": "health",
    "views": 0,
    "total_views": 0,
    "hit": false,
@@ -631,6 +409,15 @@
   {
    "handle": "@CatuRojas",
    "name": "CatuRojas",
+   "area": "health",
+   "views": 0,
+   "total_views": 0,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@HeliaMolina_M",
+   "name": "HeliaMolina_M",
    "area": "health",
    "views": 0,
    "total_views": 0,
@@ -702,54 +489,54 @@
   "keywords": [
    {
     "rank": 1,
-    "keyword": "Cataratas vs. glaucoma: hilo de síntomas (improvingnox 1,1K)"
+    "keyword": "GLP-1/GIP: «los resultados son increíbles… solo debo» (endocrinorosero, 109K)"
    },
    {
     "rank": 2,
-    "keyword": "Grok Bot riega una planta con ESP32 (ThiagoMonechesi, 10,2K)"
+    "keyword": "¿Mejor agente 24/7? Muse, Grok Bot, Claude Duet, Dots (ConnorTalksAI, 30K EN)"
    },
    {
     "rank": 3,
-    "keyword": "«20+ Grok Bots» conectados a Hermes Agent (0xMorlex, 4,9K EN)"
+    "keyword": "Grok Bot vs. Claude Duet en 2027 (nvandewetering, 9K EN)"
    },
    {
     "rank": 4,
-    "keyword": "Agentes personales y publicidad como modelo de negocio (vigstar1, 1,6K EN)"
+    "keyword": "ISP alerta por preservativos sin autorización sanitaria (biobio 12K, CNN Chile 9,9K)"
    },
    {
     "rank": 5,
-    "keyword": "NotCo pivota a vender IA (biobio, 176K)"
+    "keyword": "ISP: adulteración extrema en drogas sintéticas (La Tercera, 3,3K)"
    },
    {
     "rank": 6,
-    "keyword": "«La IA te multiplica, pero si tu criterio es 0…» (midudev, 43K)"
+    "keyword": "Minsal: cuidados ante las altas temperaturas (969)"
    },
    {
     "rank": 7,
-    "keyword": "Bill Gates: 7 pasos ante el impacto de la IA en el empleo (biobio, 18K)"
+    "keyword": "Agujero de ozono sobre la Patagonia y radiación UV (bajo alcance)"
    },
    {
     "rank": 8,
-    "keyword": "GLP-1 y testosterona (nmasunivision, 6,2K)"
+    "keyword": "Automatizaciones que solo despiertan al LLM cuando hay algo real (ErickSky, 2,4K)"
    },
    {
     "rank": 9,
-    "keyword": "Tirzepatida falsificada: alerta Cofepris/Profeco (3,4K)"
+    "keyword": "GLP-1 y menor recaída de cáncer de mama (diariomedico, 526)"
    },
    {
     "rank": 10,
-    "keyword": "Minsal: más virus respiratorios antes del verano (T13, 2,3K)"
+    "keyword": "Grok Ultra gratis para builders (precisox, 410)"
    }
   ],
-  "note": "Minadas de originales 24h del watchlist, búsqueda por temas propios de RT (GLP-1/NAION, miopía, cataratas, glaucoma, retinopatía, oftalmología, alertas regulatorias), salud en medios chilenos y agentes personales (curadas a mano). Excluidos: política (salida de Poduje, Mirosevic, Kast), crimen (Bellavista, Talagante, El Bosque), deportes, espectáculos y tecnología pura."
+  "note": "Minadas de originales 24h del watchlist, búsqueda por temas propios de RT (GLP-1/NAION, miopía, cataratas, glaucoma, retinopatía, oftalmología, alertas regulatorias), salud en medios chilenos y agentes personales (curadas a mano). Excluidos: política (salida de Poduje, Rabat, Kast, Boric), crimen (Renca, El Bosque), deportes, espectáculos, bitcoin y tecnología pura."
  },
  "trend_radar": {
   "summary": {
-   "headline": "Digest 05-12-2026: 1 respuesta en borrador (cataratas vs. glaucoma: el glaucoma no avisa y su daño no se revierte) para el filtro de Wally; sin originales; nada publicado.",
-   "takeaway": "Día flojo en salud: los medios chilenos del watchlist fueron política (salida de Poduje), espectáculos, deporte y crimen; el Minsal publicó trámites y el Día del Cáncer Oral sin tracción. Lo ocular en español fue un hilo de bienestar sobre cataratas vs. glaucoma al que le falta lo esencial: va R1 con datos del NEI. GLP-1 sin dato ocular (testosterona, falsificaciones en México). En agentes, Grok Bot regando una planta (10,2K) y los «20+ Grok Bots» en Hermes (4,9K EN) no tienen una postura verificada de RT que aporte, así que no van."
+   "headline": "Digest 06-12-2026: 1 respuesta en borrador (GLP-1/GIP y retina: si la glucosa baja muy rápido, una retinopatía previa puede empeorar al inicio) para el filtro de Wally; sin originales; nada publicado.",
+   "takeaway": "Domingo flojo en salud chilena: los medios del watchlist fueron la salida de Poduje, deportes y crimen; lo sanitario con tracción fue la alerta del ISP por preservativos sin registro (fuera de la línea de RT). Lo más visto en español del día en temas de RT es el post de un endocrinólogo colombiano sobre GLP-1/GIP (109K) que celebra que «los niveles de azúcar bajan de forma asombrosa»: va R1 con la letra chica ocular de la ficha FDA (empeoramiento transitorio de la retinopatía previa), no NAION. En agentes solo hubo encuestas de «¿mejor agente 24/7?» (30K EN) sin postura nueva verificada de RT: no van."
   },
   "corpus": {
-   "posts": 209,
+   "posts": 191,
    "min_views": 2000
   },
   "window": {
@@ -758,15 +545,15 @@
   "topics": [],
   "ideas": [
    {
-    "title": "R1 · respuesta a @improvingnox",
+    "title": "R1 · respuesta a @endocrinorosero",
     "format": "respuesta",
-    "source": "@improvingnox",
-    "topic": "Cataratas vs. glaucoma: la catarata se opera y la visión vuelve; el glaucoma no avisa y su daño no se revierte",
-    "hook_en": "Falta la diferencia más importante: la visión que quita la catarata se recupera con cirugía (9 de cada 10 operados ven mejor después). La que quita el glaucoma, no.\n\nY el glaucoma casi no avisa. Al principio no suele dar síntomas; por eso la mitad de quienes lo tienen no lo sabe. Cuando alguien ya choca con cosas a los costados, el daño está hecho: el tratamiento lo frena, pero no lo revierte.\n\nNo esperes los síntomas. Si tienes más de 60 años o un familiar con glaucoma, pide un examen con dilatación de pupila y campo visual cada 1 a 2 años.",
-    "angle": "Objetivo: https://x.com/improvingnox/status/2129012294172459209 (1.128 vistas)",
-    "why": "Base: NEI Glaucoma: «At first, glaucoma doesn’t usually have any symptoms. That’s why half of people with glaucoma don’t even know they have it»; «Treatment won’t undo any damage to your vision, but it can stop it from getting worse»; riesgo mayor si «over age 60, especially if you’re Hispanic/Latino» o «family history of glaucoma»; «If you’re at higher risk, you need to get a comprehensive dilated eye exam every 1 to 2 years»; el examen «includes a visual field test». NEI Cataracts: «Cataract surgery is safe and corrects vision problems caused by cataracts»; «9 out of 10 people who get it can see better afterwards». Fuente: NEI (nei.nih.gov) páginas «Glaucoma» y «Cataracts», actualizadas 19-ago-2026",
+    "source": "@endocrinorosero",
+    "topic": "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria",
+    "hook_en": "Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, una retinopatía diabética que ya existía puede empeorar de forma transitoria.\n\nEn el ensayo de 2 años que recoge la ficha de Ozempic (diabetes tipo 2, alto riesgo cardiovascular), las complicaciones de retinopatía fueron 8,2% con el fármaco vs. 5,2% con placebo en quienes ya tenían retinopatía, y 0,7% vs. 0,4% en quienes no la tenían.\n\nSi tienes diabetes y vas a usar uno de estos medicamentos, dile a tu médico si tienes retinopatía y controla tu fondo de ojo. Si notas cambios en tu visión durante el tratamiento, avísale.",
+    "angle": "Objetivo: https://x.com/endocrinorosero/status/2129351070971277487 (109.439 vistas)",
+    "why": "Base: Ozempic 5.3: «In a 2-year trial involving patients with type 2 diabetes and high cardiovascular risk, more events of diabetic retinopathy complications occurred in patients treated with OZEMPIC (3.0%) compared to placebo (1.8%). The absolute risk increase for diabetic retinopathy complications was larger among patients with a history of diabetic retinopathy at baseline (OZEMPIC 8.2%, placebo 5.2%) than among patients without a known history of diabetic retinopathy (OZEMPIC 0.7%, placebo 0.4%). Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy»; «Patients with a history of diabetic retinopathy should be monitored for progression of diabetic retinopathy». Guía del paciente: «tell your healthcare provider if you… have a history of diabetic retinopathy»; «Tell your healthcare provider if you have changes in vision during treatment». Mounjaro 5.7: «Temporary worsening of diabetic retinopathy has been reported with rapid improvement in glucose control». Fuente: Ficha FDA de Ozempic (DailyMed, sección 5.3) y ficha FDA de Mounjaro (DailyMed, actualizada nov-2026, sección 5.7)",
     "keywords": [
-     "Cataratas vs. glaucoma: la catarata se opera y la visión vuelve; el glaucoma no avisa y su daño no se revierte"
+     "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria"
     ]
    }
   ],
