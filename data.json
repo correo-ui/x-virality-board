@@ -1,162 +1,111 @@
 {
- "title": "Digest diario — escaneo 24h al 2026-12-06 10:30",
- "date": "2026-12-06",
+ "title": "Digest diario — escaneo 24h al 2026-12-07 10:30",
+ "date": "2026-12-07",
  "timezone": "America/Santiago",
- "updated": "2026-12-06T10:55:00-03:00",
+ "updated": "2026-12-07T11:10:00-03:00",
  "brand_title": "Grok Bot X Virality Score",
  "brand_handle": "@Drrubentorrest",
  "hits": [
   {
-   "name": "ErickSky",
-   "display_name": "ErickSky",
-   "handle": "@ErickSky",
-   "area": "ai",
-   "views": 307749,
-   "likes": 5850,
-   "replies": 42,
-   "reposts": 112,
-   "url": "https://x.com/ErickSky/status/2129428332953411739",
-   "status_url": "https://x.com/ErickSky/status/2129428332953411739",
-   "text": "Reconozco una edición hecha con Claude cuando la veo. https://t.co/waXuDkVyfG",
-   "original_en": "Reconozco una edición hecha con Claude cuando la veo. https://t.co/waXuDkVyfG",
-   "highlight": true,
-   "created_at": "2026-12-06T04:10:52.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "endocrinorosero",
-   "display_name": "endocrinorosero",
-   "handle": "@endocrinorosero",
+   "name": "SimonLevyMx",
+   "display_name": "SimonLevyMx",
+   "handle": "@SimonLevyMx",
    "area": "health",
-   "views": 109439,
-   "likes": 346,
-   "replies": 28,
-   "reposts": 21,
-   "url": "https://x.com/endocrinorosero/status/2129351070971277487",
-   "status_url": "https://x.com/endocrinorosero/status/2129351070971277487",
-   "text": "Con los tratamientos de GLP-1/GIP, conocidos como inyecciones para adelgazar, los resultados son increíbles\nSe pierde peso como nunca antes, los niveles de azúcar bajan de forma asombrosa\nTodo el mundo está muy contento. Los pacientes, los médicos, las farmacéuticas.\n\nSolo debo",
-   "original_en": "Con los tratamientos de GLP-1/GIP, conocidos como inyecciones para adelgazar, los resultados son increíbles\nSe pierde peso como nunca antes, los niveles de azúcar bajan de forma asombrosa\nTodo el mundo está muy contento. Los pacientes, los médicos, las farmacéuticas.\n\nSolo debo",
+   "views": 31238,
+   "likes": 305,
+   "replies": 10,
+   "reposts": 40,
+   "url": "https://x.com/SimonLevyMx/status/2129693597075406969",
+   "status_url": "https://x.com/SimonLevyMx/status/2129693597075406969",
+   "text": "Ozempic y Wegovy (semaglutida) imitan una sola de esas hormonas. Mounjaro (tirzepatida) imita dos. La retatrutida es la primera que imita las tres a la vez. Por eso los científicos de Eli Lilly, la empresa que la creó en Indianápolis, la apodaron “triple G”.\n\nEs una cadena de 39",
+   "original_en": "Ozempic y Wegovy (semaglutida) imitan una sola de esas hormonas. Mounjaro (tirzepatida) imita dos. La retatrutida es la primera que imita las tres a la vez. Por eso los científicos de Eli Lilly, la empresa que la creó en Indianápolis, la apodaron “triple G”.\n\nEs una cadena de 39",
    "highlight": true,
-   "created_at": "2026-12-05T23:03:51.000Z",
+   "created_at": "2026-12-06T21:44:55.000Z",
    "window": "24h",
-   "draft_en": "[R1 · respuesta] Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, una retinopatía diabética que ya existía puede empeorar de forma transitoria.\n\nEn el ensayo de 2 años que recoge la ficha de Ozempic (diabetes tipo 2, alto riesgo cardiovascular), las complicaciones de retinopatía fueron 8,2% con el fármaco vs. 5,2% con placebo en quienes ya tenían retinopatía, y 0,7% vs. 0,4% en quienes no la tenían.\n\nSi tienes diabetes y vas a usar uno de estos medicamentos, dile a tu médico si tienes retinopatía y controla tu fondo de ojo. Si notas cambios en tu visión durante el tratamiento, avísale.\n\nFuente: Ficha FDA de Ozempic (DailyMed, sección 5.3) y ficha FDA de Mounjaro (DailyMed, actualizada nov-2026, sección 5.7)",
+   "draft_en": "[R1 · respuesta] Un dato antes de que alguien la salga a buscar: la retatrutida todavía no se puede comprar legalmente en ningún país.\n\nLilly, que la desarrolla, lo dice así en su comunicado de hoy con los resultados del estudio TRIUMPH-5: no ha sido aprobada por la FDA ni por ninguna agencia regulatoria del mundo, y quien la vende al público está infringiendo la ley. Recién planea pedir la aprobación a la FDA en el primer trimestre de 2027.\n\nLos productos ilícitos que circulan como retatrutida pueden traer ingredientes desconocidos, contaminantes, demasiado o muy poco principio activo, o directamente otra sustancia.\n\nSi te la ofrecen, no te la inyectes. Si necesitas tratamiento para la obesidad o la diabetes, conversa con tu médico las opciones aprobadas.\n\nFuente: Eli Lilly, comunicado TRIUMPH-5 (7-dic-2026, investor.lilly.com) y «What to know about retatrutide» (lilly.com, actualizado oct-2026)",
    "draft_keywords": [
-    "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria"
+    "Retatrutida («triple G»): todavía no está aprobada en ningún país; lo que se vende hoy es ilícito"
    ],
-   "why_hit": "Objetivo de respuesta R1 (GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria). Base verificada: Ozempic 5.3: «In a 2-year trial involving patients with type 2 diabetes and high cardiovascular risk, more events of diabetic retinopathy complications occurred in patients treated with OZEMPIC (3.0%) compared to placebo (1.8%). The absolute risk increase for diabetic retinopathy complications was larger among patients with a history of diabetic retinopathy at baseline (OZEMPIC 8.2%, placebo 5.2%) than among patients without a known history of diabetic retinopathy (OZEMPIC 0.7%, placebo 0.4%). Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy»; «Patients with a history of diabetic retinopathy should be monitored for progression of diabetic retinopathy». Guía del paciente: «tell your healthcare provider if you… have a history of diabetic retinopathy»; «Tell your healthcare provider if you have changes in vision during treatment». Mounjaro 5.7: «Temporary worsening of diabetic retinopathy has been reported with rapid improvement in glucose control».",
-   "hook": "Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, u",
+   "why_hit": "Objetivo de respuesta R1 (Retatrutida («triple G»): todavía no está aprobada en ningún país; lo que se vende hoy es ilícito). Base verificada: Comunicado 7-dic-2026: «Retatrutide is an investigational molecule that has not been approved by the FDA or any regulatory agency anywhere in the world. Anyone purporting to sell retatrutide to consumers is breaking the law»; «Lilly plans to submit a Biologics License Application (BLA) for the treatment of obesity to the U.S. FDA by Q1 2027»; TRIUMPH-5 a 80 semanas: −25,7% de peso con retatrutida vs −20,3% con Zepbound. FAQ Lilly: «Illicit retatrutide products may contain unknown ingredients, harmful contaminants and impurities. These products may also have too much or too little active ingredient, or the wrong ingredient entirely».",
+   "hook": "Un dato antes de que alguien la salga a buscar: la retatrutida todavía no se puede comprar legalmente en ningún país.\n\nL",
    "top10_rank": 1
   },
   {
-   "name": "ConnorTalksAI",
-   "display_name": "ConnorTalksAI",
-   "handle": "@ConnorTalksAI",
+   "name": "sergiorocaa",
+   "display_name": "sergiorocaa",
+   "handle": "@sergiorocaa",
    "area": "ai",
-   "views": 30151,
-   "likes": 159,
-   "replies": 124,
-   "reposts": 6,
-   "url": "https://x.com/ConnorTalksAI/status/2129241124288057851",
-   "status_url": "https://x.com/ConnorTalksAI/status/2129241124288057851",
-   "text": "What is the best 24/7 AI Agent?\n\nMeta Muse\nGrok Bot\nClaude Duet\nChatGPT Dots\n\nBe honest… https://t.co/d6Oj6kLVA9",
-   "original_en": "What is the best 24/7 AI Agent?\n\nMeta Muse\nGrok Bot\nClaude Duet\nChatGPT Dots\n\nBe honest… https://t.co/d6Oj6kLVA9",
-   "highlight": true,
-   "created_at": "2026-12-05T15:46:58.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "CNNChile",
-   "display_name": "CNNChile",
-   "handle": "@CNNChile",
-   "area": "health",
-   "views": 9890,
-   "likes": 14,
-   "replies": 6,
-   "reposts": 16,
-   "url": "https://x.com/CNNChile/status/2129219603452891291",
-   "status_url": "https://x.com/CNNChile/status/2129219603452891291",
-   "text": "ISP detecta preservativos preservativos de origen asiático sin autorización sanitaria y advierte que podrían venderse en todo Chile\nhttps://t.co/G4LX0OWUDF",
-   "original_en": "ISP detecta preservativos preservativos de origen asiático sin autorización sanitaria y advierte que podrían venderse en todo Chile\nhttps://t.co/G4LX0OWUDF",
-   "highlight": true,
-   "created_at": "2026-12-05T14:21:27.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "nvandewetering",
-   "display_name": "nvandewetering",
-   "handle": "@nvandewetering",
-   "area": "ai",
-   "views": 9003,
-   "likes": 29,
-   "replies": 28,
-   "reposts": 0,
-   "url": "https://x.com/nvandewetering/status/2129242922373534129",
-   "status_url": "https://x.com/nvandewetering/status/2129242922373534129",
-   "text": "Grok Bot is the best Personal Agent experience if you’re willing to pay the money…\n\nBut in 2027, Claude Duet will mog it. \n\nOne of the big selling features of Grok Bot was the fact that it could (maybe) route to Opus 5.5. \n\nImagine Duet doing that for you… all the time.",
-   "original_en": "Grok Bot is the best Personal Agent experience if you’re willing to pay the money…\n\nBut in 2027, Claude Duet will mog it. \n\nOne of the big selling features of Grok Bot was the fact that it could (maybe) route to Opus 5.5. \n\nImagine Duet doing that for you… all the time.",
-   "highlight": true,
-   "created_at": "2026-12-05T15:54:06.000Z",
-   "window": "24h"
-  },
-  {
-   "name": "ErickSky",
-   "display_name": "ErickSky",
-   "handle": "@ErickSky",
-   "area": "ai",
-   "views": 3207,
-   "likes": 39,
+   "views": 9435,
+   "likes": 177,
    "replies": 0,
-   "reposts": 3,
-   "url": "https://x.com/ErickSky/status/2129324409395482932",
-   "status_url": "https://x.com/ErickSky/status/2129324409395482932",
-   "text": "Mientras los demás agentes están generando features, este @bot se queda vigilando el repositorio: revisa PRs o el código que le indiques, detecta los problemas que se van acumulando (patrones inconsistentes, falta de determinismo, código que infla tokens o que no se puede https://t.co/wPM4nOvznY",
-   "original_en": "Mientras los demás agentes están generando features, este @bot se queda vigilando el repositorio: revisa PRs o el código que le indiques, detecta los problemas que se van acumulando (patrones inconsistentes, falta de determinismo, código que infla tokens o que no se puede https://t.co/wPM4nOvznY",
-   "highlight": false,
-   "created_at": "2026-12-05T21:17:54.000Z",
+   "reposts": 19,
+   "url": "https://x.com/sergiorocaa/status/2129644423491596466",
+   "status_url": "https://x.com/sergiorocaa/status/2129644423491596466",
+   "text": "cuando te das cuenta de que llevas meses pagando cursos para aprender IA y esta persona lo acaba de explicar totalmente gratis https://t.co/kvl2raBSE5 https://t.co/QzF4zj0D0b",
+   "original_en": "cuando te das cuenta de que llevas meses pagando cursos para aprender IA y esta persona lo acaba de explicar totalmente gratis https://t.co/kvl2raBSE5 https://t.co/QzF4zj0D0b",
+   "highlight": true,
+   "created_at": "2026-12-06T18:29:32.000Z",
    "window": "24h"
   },
   {
-   "name": "ErickSky",
-   "display_name": "ErickSky",
-   "handle": "@ErickSky",
+   "name": "biobio",
+   "display_name": "biobio",
+   "handle": "@biobio",
+   "area": "health",
+   "views": 8769,
+   "likes": 22,
+   "replies": 5,
+   "reposts": 11,
+   "url": "https://x.com/biobio/status/2129753214258119011",
+   "status_url": "https://x.com/biobio/status/2129753214258119011",
+   "text": "Tras ataque a funcionario que resultó apuñalado: trabajadores de Salud de Ñuble exigen mayor resguardo\n\nhttps://t.co/OxpqSq5OaB",
+   "original_en": "Tras ataque a funcionario que resultó apuñalado: trabajadores de Salud de Ñuble exigen mayor resguardo\n\nhttps://t.co/OxpqSq5OaB",
+   "highlight": true,
+   "created_at": "2026-12-07T01:41:49.000Z",
+   "window": "24h"
+  },
+  {
+   "name": "monospodcast",
+   "display_name": "monospodcast",
+   "handle": "@monospodcast",
    "area": "ai",
-   "views": 2422,
-   "likes": 69,
+   "views": 2181,
+   "likes": 14,
    "replies": 4,
-   "reposts": 0,
-   "url": "https://x.com/ErickSky/status/2129365520583414168",
-   "status_url": "https://x.com/ErickSky/status/2129365520583414168",
-   "text": "Las automatizaciones de OC son muy útiles!\n\nPoder chequear cosas con código (sin llamar al LLM cada vez) y solo despertarlo cuando hay algo real que hacer cambia bastante el costo de tener agentes corriendo en background.\n\nSi yo tuviera un empleo usaría esto para no trabajar. https://t.co/0r5zyUpHSd",
-   "original_en": "Las automatizaciones de OC son muy útiles!\n\nPoder chequear cosas con código (sin llamar al LLM cada vez) y solo despertarlo cuando hay algo real que hacer cambia bastante el costo de tener agentes corriendo en background.\n\nSi yo tuviera un empleo usaría esto para no trabajar. https://t.co/0r5zyUpHSd",
+   "reposts": 2,
+   "url": "https://x.com/monospodcast/status/2129676377771385282",
+   "status_url": "https://x.com/monospodcast/status/2129676377771385282",
+   "text": "Este plan de Apple para construir una App Store para agentes de IA en el iPhone es extrañísimo\n\n“Cuando los usuarios descarguen una app para iPhone, también instalarían automáticamente su agente de IA asociado, de forma muy similar a como hoy, al descargar una app, también se https://t.co/C3xRg9PJoT https://t.co/wpa1PCBfnb",
+   "original_en": "Este plan de Apple para construir una App Store para agentes de IA en el iPhone es extrañísimo\n\n“Cuando los usuarios descarguen una app para iPhone, también instalarían automáticamente su agente de IA asociado, de forma muy similar a como hoy, al descargar una app, también se https://t.co/C3xRg9PJoT https://t.co/wpa1PCBfnb",
    "highlight": false,
-   "created_at": "2026-12-06T00:01:16.000Z",
+   "created_at": "2026-12-06T20:36:30.000Z",
    "window": "24h"
   },
   {
-   "name": "ErickSky",
-   "display_name": "ErickSky",
-   "handle": "@ErickSky",
+   "name": "e_opore",
+   "display_name": "e_opore",
+   "handle": "@e_opore",
    "area": "ai",
-   "views": 2095,
-   "likes": 53,
-   "replies": 2,
-   "reposts": 1,
-   "url": "https://x.com/ErickSky/status/2129448817619616076",
-   "status_url": "https://x.com/ErickSky/status/2129448817619616076",
-   "text": "Qué locura lo que se puede hacer ahora mismo con IA + ThreeJS\n\nEstamos a nada de un boom de grandes historias contadas de forma preciosa en los videojuegos! https://t.co/xZ0Aa8Exbg",
-   "original_en": "Qué locura lo que se puede hacer ahora mismo con IA + ThreeJS\n\nEstamos a nada de un boom de grandes historias contadas de forma preciosa en los videojuegos! https://t.co/xZ0Aa8Exbg",
+   "views": 2048,
+   "likes": 52,
+   "replies": 6,
+   "reposts": 7,
+   "url": "https://x.com/e_opore/status/2129884554194289034",
+   "status_url": "https://x.com/e_opore/status/2129884554194289034",
+   "text": "𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗥𝗼𝗮𝗱𝗺𝗮𝗽.\n───────────────────────\n\n𝗣𝗵𝗮𝘀𝗲 𝟭: 𝗨𝗻𝗱𝗲𝗿𝘀𝘁𝗮𝗻𝗱𝗶𝗻𝗴 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀\n\n→ AI Agent Fundamentals:\n\n• What are AI Agents?\n• How AI Agents work\n• AI Agents vs LLMs vs Chatbots\n• Autonomous https://t.co/5TKrx5MgGh",
+   "original_en": "𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗥𝗼𝗮𝗱𝗺𝗮𝗽.\n───────────────────────\n\n𝗣𝗵𝗮𝘀𝗲 𝟭: 𝗨𝗻𝗱𝗲𝗿𝘀𝘁𝗮𝗻𝗱𝗶𝗻𝗴 𝗔𝗜 𝗔𝗴𝗲𝗻𝘁𝘀\n\n→ AI Agent Fundamentals:\n\n• What are AI Agents?\n• How AI Agents work\n• AI Agents vs LLMs vs Chatbots\n• Autonomous https://t.co/5TKrx5MgGh",
    "highlight": false,
-   "created_at": "2026-12-06T05:32:16.000Z",
+   "created_at": "2026-12-07T10:23:43.000Z",
    "window": "24h"
   }
  ],
  "virals": [],
  "outsiders": [],
  "patterns": [
-  "GLP-1 en español: entusiasmo por el peso y la glucosa; el ojo aparece solo como miedo («te quedas sin visión»)",
-  "Agentes personales: encuestas de «¿cuál es el mejor?» con muchas respuestas, sin dato nuevo",
-  "Medios chilenos en domingo: política, deporte y crimen; salud solo alertas del ISP",
-  "Calor y UV: avisos de baja tracción; tema ya publicado por RT"
+  "GLP-1: el entusiasmo pasa a la retatrutida aunque aún no está aprobada; el hilo ya pregunta dónde comprarla",
+  "Agentes personales: encuestas repetidas de «¿cuál es el mejor?» sin dato nuevo",
+  "Medios chilenos en lunes: IPC, crimen y deporte; salud solo avisos de playa (fragata portuguesa)",
+  "Ocular en español: contenido de bienestar sobre cataratas con poca tracción"
  ],
  "no_hits": [
   {
@@ -170,29 +119,14 @@
    "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   },
   {
-   "handle": "@midudev",
-   "max_views": 0,
-   "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
-  },
-  {
-   "handle": "@sergiorocaa",
-   "max_views": 182,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 182."
-  },
-  {
    "handle": "@bilinkis",
    "max_views": 0,
    "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   },
   {
    "handle": "@ministeriosalud",
-   "max_views": 969,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 969."
-  },
-  {
-   "handle": "@adnradiochile",
-   "max_views": 1858,
-   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 1.858."
+   "max_views": 1424,
+   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 1.424."
   },
   {
    "handle": "@Pajarobere",
@@ -211,18 +145,23 @@
   },
   {
    "handle": "@HeliaMolina_M",
+   "max_views": 49,
+   "reason": "Ningún original (24h) llegó a 2.000 vistas; máximo 49."
+  },
+  {
+   "handle": "@jmanalich",
    "max_views": 0,
    "reason": "Sin originales de IA o salud en las últimas 24h (búsqueda filtrada por tema)."
   }
  ],
  "virals_window": "last ~48h",
  "virals_target": 20,
- "hits_count": 8,
+ "hits_count": 5,
  "outsiders_count": 0,
  "previous_day": {
-  "date": "2026-12-05",
-  "hits_count": 22,
-  "total_views": 179469
+  "date": "2026-12-06",
+  "hits_count": 8,
+  "total_views": 473956
  },
  "leaderboards": {
   "as_of": "2026-09-15",
@@ -290,38 +229,11 @@
  },
  "day_roster": [
   {
-   "handle": "@ErickSky",
-   "name": "ErickSky",
+   "handle": "@midudev",
+   "name": "midudev",
    "area": "ai",
-   "views": 307749,
-   "total_views": 364118,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@CNNChile",
-   "name": "CNNChile",
-   "area": "health",
-   "views": 9890,
-   "total_views": 11273,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@jmanalich",
-   "name": "jmanalich",
-   "area": "health",
-   "views": 2717,
-   "total_views": 2717,
-   "hit": true,
-   "window": "24h"
-  },
-  {
-   "handle": "@Cooperativa",
-   "name": "Cooperativa",
-   "area": "health",
-   "views": 2568,
-   "total_views": 28972,
+   "views": 55801,
+   "total_views": 136601,
    "hit": true,
    "window": "24h"
   },
@@ -329,26 +241,62 @@
    "handle": "@adnradiochile",
    "name": "adnradiochile",
    "area": "health",
-   "views": 1858,
-   "total_views": 9867,
-   "hit": false,
+   "views": 20474,
+   "total_views": 75471,
+   "hit": true,
    "window": "24h"
   },
   {
-   "handle": "@ministeriosalud",
-   "name": "ministeriosalud",
+   "handle": "@CNNChile",
+   "name": "CNNChile",
    "area": "health",
-   "views": 969,
-   "total_views": 969,
-   "hit": false,
+   "views": 19636,
+   "total_views": 144936,
+   "hit": true,
    "window": "24h"
   },
   {
    "handle": "@sergiorocaa",
    "name": "sergiorocaa",
    "area": "ai",
-   "views": 182,
-   "total_views": 182,
+   "views": 9435,
+   "total_views": 11354,
+   "hit": true,
+   "window": "24h"
+  },
+  {
+   "handle": "@ErickSky",
+   "name": "ErickSky",
+   "area": "ai",
+   "views": 7783,
+   "total_views": 46669,
+   "hit": true,
+   "window": "24h"
+  },
+  {
+   "handle": "@Cooperativa",
+   "name": "Cooperativa",
+   "area": "health",
+   "views": 4010,
+   "total_views": 56661,
+   "hit": true,
+   "window": "24h"
+  },
+  {
+   "handle": "@ministeriosalud",
+   "name": "ministeriosalud",
+   "area": "health",
+   "views": 1424,
+   "total_views": 1424,
+   "hit": false,
+   "window": "24h"
+  },
+  {
+   "handle": "@HeliaMolina_M",
+   "name": "HeliaMolina_M",
+   "area": "health",
+   "views": 49,
+   "total_views": 49,
    "hit": false,
    "window": "24h"
   },
@@ -364,15 +312,6 @@
   {
    "handle": "@freddier",
    "name": "freddier",
-   "area": "ai",
-   "views": 0,
-   "total_views": 0,
-   "hit": false,
-   "window": "24h"
-  },
-  {
-   "handle": "@midudev",
-   "name": "midudev",
    "area": "ai",
    "views": 0,
    "total_views": 0,
@@ -416,8 +355,8 @@
    "window": "24h"
   },
   {
-   "handle": "@HeliaMolina_M",
-   "name": "HeliaMolina_M",
+   "handle": "@jmanalich",
+   "name": "jmanalich",
    "area": "health",
    "views": 0,
    "total_views": 0,
@@ -489,54 +428,54 @@
   "keywords": [
    {
     "rank": 1,
-    "keyword": "GLP-1/GIP: «los resultados son increíbles… solo debo» (endocrinorosero, 109K)"
+    "keyword": "Retatrutida «triple G» de Lilly (SimonLevyMx, 31K) + TRIUMPH-5 hoy"
    },
    {
     "rank": 2,
-    "keyword": "¿Mejor agente 24/7? Muse, Grok Bot, Claude Duet, Dots (ConnorTalksAI, 30K EN)"
+    "keyword": "Minsal: prohibición de baño en 13 playas por fragata portuguesa (≤3K)"
    },
    {
     "rank": 3,
-    "keyword": "Grok Bot vs. Claude Duet en 2027 (nvandewetering, 9K EN)"
+    "keyword": "Muere mujer tras 9 días en UCI del hospital de Punta Arenas (biobio, 18K)"
    },
    {
     "rank": 4,
-    "keyword": "ISP alerta por preservativos sin autorización sanitaria (biobio 12K, CNN Chile 9,9K)"
+    "keyword": "Funcionario de salud apuñalado en Ñuble (biobio, 8,8K)"
    },
    {
     "rank": 5,
-    "keyword": "ISP: adulteración extrema en drogas sintéticas (La Tercera, 3,3K)"
+    "keyword": "¿Cuántos agentes más? Grok Bot, Dots, Duet, Muse, Bunny (k2sbhai, 9,7K EN)"
    },
    {
     "rank": 6,
-    "keyword": "Minsal: cuidados ante las altas temperaturas (969)"
+    "keyword": "Curso de Google para crear agentes de IA (robiartec, 56K)"
    },
    {
     "rank": 7,
-    "keyword": "Agujero de ozono sobre la Patagonia y radiación UV (bajo alcance)"
+    "keyword": "App Store de agentes de IA en el iPhone (monospodcast, 2,2K)"
    },
    {
     "rank": 8,
-    "keyword": "Automatizaciones que solo despiertan al LLM cuando hay algo real (ErickSky, 2,4K)"
+    "keyword": "Cataratas y «bioquímica ocular» (Vitalizate_ya, 1,5K)"
    },
    {
     "rank": 9,
-    "keyword": "GLP-1 y menor recaída de cáncer de mama (diariomedico, 526)"
+    "keyword": "ISP: preservativos sin registro sanitario (24 Horas, 1,9K)"
    },
    {
     "rank": 10,
-    "keyword": "Grok Ultra gratis para builders (precisox, 410)"
+    "keyword": "Hermes Agent desktop reconstruida (mikenevermiss, 1,3K EN)"
    }
   ],
-  "note": "Minadas de originales 24h del watchlist, búsqueda por temas propios de RT (GLP-1/NAION, miopía, cataratas, glaucoma, retinopatía, oftalmología, alertas regulatorias), salud en medios chilenos y agentes personales (curadas a mano). Excluidos: política (salida de Poduje, Rabat, Kast, Boric), crimen (Renca, El Bosque), deportes, espectáculos, bitcoin y tecnología pura."
+  "note": "Minadas de originales 24h del watchlist, búsqueda por temas propios de RT (GLP-1/NAION, miopía, cataratas, glaucoma, retinopatía, oftalmología, alertas regulatorias), salud en medios chilenos y agentes personales (curadas a mano). Excluidos: política, economía (IPC), crimen (Maipú, Chiguayante), deportes, espectáculos y tecnología pura."
  },
  "trend_radar": {
   "summary": {
-   "headline": "Digest 06-12-2026: 1 respuesta en borrador (GLP-1/GIP y retina: si la glucosa baja muy rápido, una retinopatía previa puede empeorar al inicio) para el filtro de Wally; sin originales; nada publicado.",
-   "takeaway": "Domingo flojo en salud chilena: los medios del watchlist fueron la salida de Poduje, deportes y crimen; lo sanitario con tracción fue la alerta del ISP por preservativos sin registro (fuera de la línea de RT). Lo más visto en español del día en temas de RT es el post de un endocrinólogo colombiano sobre GLP-1/GIP (109K) que celebra que «los niveles de azúcar bajan de forma asombrosa»: va R1 con la letra chica ocular de la ficha FDA (empeoramiento transitorio de la retinopatía previa), no NAION. En agentes solo hubo encuestas de «¿mejor agente 24/7?» (30K EN) sin postura nueva verificada de RT: no van."
+   "headline": "Digest 07-12-2026: 1 respuesta en borrador (retatrutida: todavía no está aprobada en ningún país; lo que se vende es ilícito) para el filtro de Wally; sin originales; nada publicado.",
+   "takeaway": "Lunes con poca salud en X: en los medios chilenos del watchlist dominaron IPC, crimen y deporte; lo sanitario fue la fragata portuguesa en playas (fuera de la línea de RT) y noticias hospitalarias sin ángulo. Lo más visto en español en temas de RT fue un post sobre la retatrutida, el «triple G» de Lilly (31K), que sugiere que ya está ahorrando dinero: va R1 con la cita del propio Lilly (comunicado TRIUMPH-5 de hoy: no aprobada por ninguna agencia; venderla es ilegal). En agentes solo encuestas de «¿cuál es el mejor?» y cursos: no van."
   },
   "corpus": {
-   "posts": 191,
+   "posts": 306,
    "min_views": 2000
   },
   "window": {
@@ -545,15 +484,15 @@
   "topics": [],
   "ideas": [
    {
-    "title": "R1 · respuesta a @endocrinorosero",
+    "title": "R1 · respuesta a @SimonLevyMx",
     "format": "respuesta",
-    "source": "@endocrinorosero",
-    "topic": "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria",
-    "hook_en": "Lo de «los niveles de azúcar bajan de forma asombrosa» tiene letra chica en el ojo: cuando la glucosa baja muy rápido, una retinopatía diabética que ya existía puede empeorar de forma transitoria.\n\nEn el ensayo de 2 años que recoge la ficha de Ozempic (diabetes tipo 2, alto riesgo cardiovascular), las complicaciones de retinopatía fueron 8,2% con el fármaco vs. 5,2% con placebo en quienes ya tenían retinopatía, y 0,7% vs. 0,4% en quienes no la tenían.\n\nSi tienes diabetes y vas a usar uno de estos medicamentos, dile a tu médico si tienes retinopatía y controla tu fondo de ojo. Si notas cambios en tu visión durante el tratamiento, avísale.",
-    "angle": "Objetivo: https://x.com/endocrinorosero/status/2129351070971277487 (109.439 vistas)",
-    "why": "Base: Ozempic 5.3: «In a 2-year trial involving patients with type 2 diabetes and high cardiovascular risk, more events of diabetic retinopathy complications occurred in patients treated with OZEMPIC (3.0%) compared to placebo (1.8%). The absolute risk increase for diabetic retinopathy complications was larger among patients with a history of diabetic retinopathy at baseline (OZEMPIC 8.2%, placebo 5.2%) than among patients without a known history of diabetic retinopathy (OZEMPIC 0.7%, placebo 0.4%). Rapid improvement in glucose control has been associated with a temporary worsening of diabetic retinopathy»; «Patients with a history of diabetic retinopathy should be monitored for progression of diabetic retinopathy». Guía del paciente: «tell your healthcare provider if you… have a history of diabetic retinopathy»; «Tell your healthcare provider if you have changes in vision during treatment». Mounjaro 5.7: «Temporary worsening of diabetic retinopathy has been reported with rapid improvement in glucose control». Fuente: Ficha FDA de Ozempic (DailyMed, sección 5.3) y ficha FDA de Mounjaro (DailyMed, actualizada nov-2026, sección 5.7)",
+    "source": "@SimonLevyMx",
+    "topic": "Retatrutida («triple G»): todavía no está aprobada en ningún país; lo que se vende hoy es ilícito",
+    "hook_en": "Un dato antes de que alguien la salga a buscar: la retatrutida todavía no se puede comprar legalmente en ningún país.\n\nLilly, que la desarrolla, lo dice así en su comunicado de hoy con los resultados del estudio TRIUMPH-5: no ha sido aprobada por la FDA ni por ninguna agencia regulatoria del mundo, y quien la vende al público está infringiendo la ley. Recién planea pedir la aprobación a la FDA en el primer trimestre de 2027.\n\nLos productos ilícitos que circulan como retatrutida pueden traer ingredientes desconocidos, contaminantes, demasiado o muy poco principio activo, o directamente otra sustancia.\n\nSi te la ofrecen, no te la inyectes. Si necesitas tratamiento para la obesidad o la diabetes, conversa con tu médico las opciones aprobadas.",
+    "angle": "Objetivo: https://x.com/SimonLevyMx/status/2129693597075406969 (31.238 vistas)",
+    "why": "Base: Comunicado 7-dic-2026: «Retatrutide is an investigational molecule that has not been approved by the FDA or any regulatory agency anywhere in the world. Anyone purporting to sell retatrutide to consumers is breaking the law»; «Lilly plans to submit a Biologics License Application (BLA) for the treatment of obesity to the U.S. FDA by Q1 2027»; TRIUMPH-5 a 80 semanas: −25,7% de peso con retatrutida vs −20,3% con Zepbound. FAQ Lilly: «Illicit retatrutide products may contain unknown ingredients, harmful contaminants and impurities. These products may also have too much or too little active ingredient, or the wrong ingredient entirely». Fuente: Eli Lilly, comunicado TRIUMPH-5 (7-dic-2026, investor.lilly.com) y «What to know about retatrutide» (lilly.com, actualizado oct-2026)",
     "keywords": [
-     "GLP-1/GIP y retina: cuando la glucosa baja muy rápido, una retinopatía diabética previa puede empeorar de forma transitoria"
+     "Retatrutida («triple G»): todavía no está aprobada en ningún país; lo que se vende hoy es ilícito"
     ]
    }
   ],
